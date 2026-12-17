@@ -1,0 +1,66 @@
+
+version: 2
+
+models:
+  - name: dim_users
+    description: "User-level dimension containing user attributes, activity, subscription, and support metrics."
+    columns:
+      - name: user_id
+        description: "Unique identifier for each user."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_product_events
+    description: "One row per product event, including event details and date dimensions."
+    columns:
+      - name: event_id
+        description: "Unique identifier for each product event."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_sessions
+    description: "One row per user session, including duration, event count, and session date dimensions."
+    columns:
+      - name: session_id
+        description: "Unique identifier for each session."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_feature_usage
+    description: "One row per feature usage record, including feature name, usage count, and date dimensions."
+    columns:
+      - name: usage_id
+        description: "Unique identifier for each feature usage record."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_subscriptions
+    description: "One row per subscription, including plan, status, price, duration, and active subscription indicator."
+    columns:
+      - name: subscription_id
+        description: "Unique identifier for each subscription."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_payments
+    description: "One row per payment, including amount, method, status, and payment date dimensions."
+    columns:
+      - name: payment_id
+        description: "Unique identifier for each payment."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_support_tickets
+    description: "One row per support ticket, including category, priority, status, and resolution time."
+    columns:
+      - name: ticket_id
+        description: "Unique identifier for each support ticket."
+        tests:
+          - unique
+          - not_null

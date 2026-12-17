@@ -1,0 +1,26 @@
+FUNNEL_GROUP,FEATURE_NAME,USERS_IN_GROUP,ADOPTED_USERS,ADOPTION_RATE
+Registration Only,automation,2863,1319,46.07
+Registration Only,collaboration,2863,1268,44.29
+Registration Only,dashboard,2863,1302,45.48
+Registration Only,export,2863,1256,43.87
+Registration Only,reports,2863,1340,46.80
+First Login,automation,3538,1561,44.12
+First Login,collaboration,3538,1550,43.81
+First Login,dashboard,3538,1548,43.75
+First Login,export,3538,1612,45.56
+First Login,reports,3538,1508,42.62
+Dashboard Exploration,automation,1560,714,45.77
+Dashboard Exploration,collaboration,1560,724,46.41
+Dashboard Exploration,dashboard,1560,723,46.35
+Dashboard Exploration,export,1560,751,48.14
+Dashboard Exploration,reports,1560,711,45.58
+Core Feature Usage,automation,1068,468,43.82
+Core Feature Usage,collaboration,1068,497,46.54
+Core Feature Usage,dashboard,1068,472,44.19
+Core Feature Usage,export,1068,506,47.38
+Core Feature Usage,reports,1068,478,44.76
+Product Value Action,automation,971,447,46.04
+Product Value Action,collaboration,971,432,44.49
+Product Value Action,dashboard,971,446,45.93
+Product Value Action,export,971,443,45.62
+Product Value Action,reports,971,425,43.77

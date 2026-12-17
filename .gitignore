@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ipython/
+
+# Virtual Environments
+.venv/
+.venv_dbt/
+venv/
+env/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Environment Variables and Credentials
+.env
+.env.*
+profiles.yml
+*.pem
+*.key
+
+# Jupyter
+.ipython/
+
+# VS Code
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.log
+*.tmp
+
+# Personal / Local Configuration
+.user
+.user.yml

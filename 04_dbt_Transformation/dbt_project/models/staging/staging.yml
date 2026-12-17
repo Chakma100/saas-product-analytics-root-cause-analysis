@@ -1,0 +1,150 @@
+
+version: 2
+
+models:
+  - name: stg_users
+    description: "Cleaned user information for analyzing customer demographics, acquisition channels, signup trends, and company characteristics."
+    columns:
+      - name: user_id
+        description: "Unique identifier assigned to each user."
+        data_tests:
+          - unique
+          - not_null
+      - name: signup_date
+        description: "Date when the user registered."
+      - name: country
+        description: "Country where the user is located."
+      - name: acquisition_source
+        description: "Marketing or acquisition channel through which the user was acquired."
+      - name: user_type
+        description: "Category or type assigned to the user."
+      - name: company_size
+        description: "Size category of the user's company."
+
+  - name: stg_product_events
+    description: "Cleaned product event records used to analyze user activity, engagement, and feature interactions."
+    columns:
+      - name: event_id
+        description: "Unique identifier for each product event."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the user who performed the event."
+        data_tests:
+          - not_null
+      - name: event_name
+        description: "Name of the action performed by the user."
+      - name: feature_name
+        description: "Product feature associated with the event."
+      - name: event_timestamp
+        description: "Date and time when the event occurred."
+      - name: platform
+        description: "Platform through which the user interacted with the product."
+
+  - name: stg_sessions
+    description: "Cleaned user session records used to measure session frequency, duration, and engagement."
+    columns:
+      - name: session_id
+        description: "Unique identifier for each session."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the user associated with the session."
+        data_tests:
+          - not_null
+      - name: session_start
+        description: "Timestamp when the session started."
+      - name: session_end
+        description: "Timestamp when the session ended."
+      - name: duration_minutes
+        description: "Total session duration in minutes."
+      - name: events_count
+        description: "Number of events recorded during the session."
+
+  - name: stg_subscriptions
+    description: "Cleaned subscription records used to analyze subscription plans, recurring revenue, and customer lifecycle."
+    columns:
+      - name: subscription_id
+        description: "Unique identifier for each subscription."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the subscription owner."
+        data_tests:
+          - not_null
+      - name: plan_name
+        description: "Name of the subscription plan."
+      - name: monthly_price
+        description: "Monthly subscription price."
+      - name: subscription_status
+        description: "Recorded status of the subscription."
+      - name: start_date
+        description: "Date when the subscription started."
+      - name: end_date
+        description: "Date when the subscription ended; NULL means no recorded end date."
+
+  - name: stg_feature_usage
+    description: "Cleaned feature usage records used to analyze feature adoption and usage frequency."
+    columns:
+      - name: usage_id
+        description: "Unique identifier for each feature usage record."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the user who used the feature."
+        data_tests:
+          - not_null
+      - name: feature_name
+        description: "Name of the product feature used."
+      - name: usage_count
+        description: "Number of times the feature was used."
+      - name: usage_date
+        description: "Date when feature usage was recorded."
+
+  - name: stg_payments
+    description: "Cleaned payment transactions used to analyze revenue, payment methods, and transaction performance."
+    columns:
+      - name: payment_id
+        description: "Unique identifier for each payment."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the user who made the payment."
+        data_tests:
+          - not_null
+      - name: amount
+        description: "Monetary amount of the payment."
+      - name: payment_method
+        description: "Payment method used for the transaction."
+      - name: payment_status
+        description: "Recorded status of the payment."
+      - name: payment_date
+        description: "Date when the payment occurred."
+
+  - name: stg_support_tickets
+    description: "Cleaned customer support tickets used to analyze issue categories, priorities, and resolution performance."
+    columns:
+      - name: ticket_id
+        description: "Unique identifier for each support ticket."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Identifier of the user who submitted the ticket."
+        data_tests:
+          - not_null
+      - name: category
+        description: "Category of the reported customer issue."
+      - name: priority
+        description: "Priority assigned to the ticket."
+      - name: ticket_status
+        description: "Recorded status of the support ticket."
+      - name: resolution_hours
+        description: "Number of hours required to resolve the ticket."
+      - name: ticket_date
+        description: "Date when the support ticket was created."

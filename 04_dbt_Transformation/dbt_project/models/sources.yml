@@ -1,0 +1,22 @@
+
+version: 2
+
+sources:
+  - name: raw
+    database: SAAS_PRODUCT_ANALYTICS_DB
+    schema: RAW
+
+    tables:
+      - name: users_raw
+
+      - name: product_events_raw
+
+      - name: sessions_raw
+
+      - name: subscriptions_raw
+
+      - name: feature_usage_raw
+
+      - name: payments_raw
+
+      - name: support_tickets_raw
